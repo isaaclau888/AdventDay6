@@ -1,5 +1,7 @@
 # AdventDay6
 <img width="1504" height="814" alt="image" src="https://github.com/user-attachments/assets/bb8e7761-4d90-4135-8e09-8e2e2ca2b242" /> <p>
+<img width="1504" height="814" alt="image" src="https://github.com/user-attachments/assets/6680938d-e136-4db6-b933-b3258dbcf334" />
+
 I made a round bauble PCB for Christmas. The 10 LEDs light up one by one, like a chaser.
 It uses a NE555P and CD4017, so no microcontroller.
 I put a hedgehog on the back because I like hedgehogs.
