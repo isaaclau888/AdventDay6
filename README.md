@@ -12,6 +12,7 @@ I put a hedgehog on the back because I like hedgehogs.
 
 ## Parts and prices
 Prices from DigiKey. Full list with links is in bom.csv.
+https://github.com/isaaclau888/AdventDay6/blob/main/bom.csv
 
 - NE555P x1 - $0.59
 - CD4017BE x1 - $1.39
@@ -31,3 +32,7 @@ JLCPCB: $2 for 5 boards, 2 layer, before shipping.
 Total with PCB: $8.63
 
 The KiCad files and gerbers.zip are in this repo.
+https://github.com/isaaclau888/AdventDay6/blob/main/AdventD6.kicad_pcb
+https://github.com/isaaclau888/AdventDay6/blob/main/AdventD6.kicad_pro
+https://github.com/isaaclau888/AdventDay6/blob/main/AdventD6.kicad_sch
+https://github.com/isaaclau888/AdventDay6/blob/main/gerbers.zip
