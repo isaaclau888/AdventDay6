@@ -1,0 +1,12 @@
+Part,Quantity,Price (USD),Total (USD),Link,Notes
+NE555P,1,0.59,0.59,https://www.digikey.com/en/products/detail/texas-instruments/NE555P/277057,DigiKey
+CD4017BE,1,1.39,1.39,https://www.digikey.com/en/products/detail/texas-instruments/CD4017BE/67253,DigiKey
+3mm LED INL-3AR30,10,0.134,1.34,https://www.digikey.com/en/products/detail/inolux/INL-3AR30/7604620,DigiKey price for 10
+470 ohm resistor MFR-25FBF52-470R,1,0.10,0.10,https://www.digikey.com/en/products/detail/yageo/MFR-25FBF52-470R/9138172,DigiKey
+1k resistor MFR-25FBF52-1K,1,0.10,0.10,https://www.digikey.com/en/products/detail/yageo/MFR-25FBF52-1K/13011,DigiKey
+50k potentiometer 3296P-1-503LF,1,2.16,2.16,https://www.digikey.com/en/products/detail/bourns-inc/3296P-1-503LF/1088039,DigiKey
+1uF capacitor RCER71H105K2K1H03B,1,0.75,0.75,https://www.digikey.com/en/products/detail/murata-electronics/RCER71H105K2K1H03B/4277789,DigiKey
+0.01uF capacitor MC2-0603B103M500BF3,1,0.092,0.09,https://www.digikey.com/en/products/detail/lumimax-optoelectronic-technology/MC2-0603B103M500BF3/16735090,DigiKey Marketplace min 10
+2 pin header TSW-102-07-L-S,1,0.11,0.11,https://www.digikey.com/en/products/detail/samtec-inc/TSW-102-07-L-S/1101425,DigiKey
+PCB (JLCPCB 5 pieces),1,2.00,2.00,https://jlcpcb.com,2 layer before shipping
+Total,,,8.63,,
