@@ -5,7 +5,7 @@ It uses a NE555P and CD4017, so no microcontroller.
 I put a hedgehog on the back because I like hedgehogs.
 
 ## PCB
-<img width="742" height="788" alt="image" src="https://github.com/user-attachments/assets/030458b9-0d49-42c0-ba01-a4d332a1bb05" />
+<img width="752" height="704" alt="image" src="https://github.com/user-attachments/assets/4f5db7e2-56e2-4218-91e4-4fd412e24e43" />
 
 ## Schematic
 <img width="742" height="788" alt="image" src="https://github.com/user-attachments/assets/f8a1eebb-860d-4cda-8cde-4d2f8ff00601" />
