@@ -1,2 +1,33 @@
 # AdventDay6
-<img width="1504" height="814" alt="image" src="https://github.com/user-attachments/assets/bb8e7761-4d90-4135-8e09-8e2e2ca2b242" />
+<img width="1504" height="814" alt="image" src="https://github.com/user-attachments/assets/bb8e7761-4d90-4135-8e09-8e2e2ca2b242" /> <p>
+I made a round bauble PCB for Christmas. The 10 LEDs light up one by one, like a chaser.
+It uses a NE555P and CD4017, so no microcontroller.
+I put a hedgehog on the back because I like hedgehogs.
+
+## PCB
+<img width="742" height="788" alt="image" src="https://github.com/user-attachments/assets/030458b9-0d49-42c0-ba01-a4d332a1bb05" />
+
+## Schematic
+<img width="742" height="788" alt="image" src="https://github.com/user-attachments/assets/f8a1eebb-860d-4cda-8cde-4d2f8ff00601" />
+
+## Parts and prices
+Prices from DigiKey. Full list with links is in bom.csv.
+
+- NE555P x1 - $0.59
+- CD4017BE x1 - $1.39
+- 3mm LED x10 - $1.34
+- 470 ohm resistor x1 - $0.10
+- 1k resistor x1 - $0.10
+- 50k potentiometer x1 - $2.16
+- 1uF capacitor x1 - $0.75
+- 0.01uF capacitor x1 - $0.09
+- 2 pin header x1 - $0.11
+
+Parts total: $6.63
+
+## PCB price
+JLCPCB: $2 for 5 boards, 2 layer, before shipping.
+
+Total with PCB: $8.63
+
+The KiCad files and gerbers.zip are in this repo.
